@@ -1,5 +1,5 @@
 import type { Project } from '@/data/projects';
-import { ArrowUpRight, ExternalLink, Github, FileText } from 'lucide-react';
+import { ExternalLink, Github, FileText } from 'lucide-react';
 
 function ProjectThumbnail({ project }: { project: Project }) {
   if (project.image) {
@@ -79,14 +79,26 @@ export function ProjectCard({ project, onOpen }: Props) {
           )}
         </div>
 
-        <button
-          type="button"
-          onClick={() => onOpen(project)}
-          className="mt-5 inline-flex items-center gap-1.5 self-start text-sm font-semibold text-accent-600 transition-colors hover:text-accent-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-500"
-        >
-          View Project
-          <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-        </button>
+        <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2">
+          <button
+            type="button"
+            onClick={() => onOpen(project)}
+            className="btn-secondary !px-3 !py-2 text-sm font-semibold text-accent-700 hover:border-accent-300 hover:bg-accent-50 hover:text-accent-700"
+          >
+            Read More
+          </button>
+          {project.report && (
+            <a
+              href={project.report}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-sm font-semibold text-ink-700 transition-colors hover:text-accent-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-500"
+            >
+              View Project Report
+              <ExternalLink className="h-4 w-4" />
+            </a>
+          )}
+        </div>
       </div>
     </article>
   );

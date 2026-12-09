@@ -57,7 +57,7 @@ export const projects: Project[] = [
     image: 'microcontroller.png',
     github: '',
     demo: '',
-    report: '',
+    report: 'https://drive.google.com/file/d/1x8S3sR4ZGgE_nXhAAG2ACF9durO0va0a/view?usp=sharing',
   },
   {
     id: 'solar-tracker',
@@ -78,7 +78,7 @@ export const projects: Project[] = [
     image: 'assets/WhatsApp_Image_2026-10-30_at_11.10.51_PM.jpeg',
     github: '',
     demo: '',
-    report: '',
+    report: 'https://drive.google.com/file/d/1DoBlLHgKu8An0dvvouQjX9oNLL9Q59fV/view?usp=sharing',
   },
   {
     id: 'sustainable-birdhouse-design',
@@ -129,7 +129,7 @@ export const projects: Project[] = [
     image: 'assets/image copy 4.png',
     github: '',
     demo: '',
-    report: '',
+    report: 'https://drive.google.com/file/d/1p4bKyRsOkWKK1UOjCRZfYR13ZouXHri8/view?usp=sharing',
   },
   {
     id: 'phone-holder-solidworks',
@@ -150,7 +150,7 @@ export const projects: Project[] = [
     image: 'assets/image.png',
     github: '',
     demo: '',
-    report: '',
+    report: 'https://canva.link/vkdaymft04pqg88',
   },
   {
     id: 'crane-systems-spc',
@@ -179,7 +179,7 @@ export const projects: Project[] = [
     image: 'assets/20260128_075728.jpg',
     github: '',
     demo: '',
-    report: '',
+    report: 'https://drive.google.com/file/d/1ZJ_DNMMU0krtWRjqgoWFDXVMhAz0ie4b/view?usp=sharing',
   },
   {
     id: 'hydraulic-sequential-control',
@@ -220,7 +220,7 @@ export const projects: Project[] = [
     image: 'assets/image copy 2.png',
     github: '',
     demo: '',
-    report: '',
+    report: 'https://drive.google.com/file/d/1u87aCFTYJm1qXC4Plvko63TX9bCCyiit/view?usp=sharing',
   },
   {
     id: 'plc-hydraulic-cylinder-control',
@@ -258,7 +258,7 @@ export const projects: Project[] = [
     image: 'assets/image copy 3.png',
     github: '',
     demo: '',
-    report: '',
+    report: 'https://drive.google.com/file/d/14Vu2Bc6YqMdWKHQz7-YvHaL5CKoGhPmB/view?usp=sharing',
   },
   {
     id: 'web-development',
